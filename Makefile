@@ -30,7 +30,7 @@ ARCH_AMD  := linux/amd64
 ARCH_ARM  := linux/arm64
 
 # Container registry (internal, insecure is already configured on hosts)
-REGISTRY_HOST ?= registry.munchbox
+REGISTRY_HOST ?= registry.munchbox.cc
 REGISTRY ?= $(REGISTRY_HOST)
 
 # Full image name with registry
